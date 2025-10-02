@@ -522,11 +522,11 @@ color: var(--text-color);
 }
 
 .Banners-destinos {
-  background-image: url('./imagenes/paisaje-amarillo.jpg');
+  background-image: url('./imagenes/paisaje-amarillo.webp');
 }
 
 .Banners-contacto {
-  background-image: url('./imagenes/viajes-por-el-mundo-londres.jpg');
+  background-image: url('./imagenes/viajes-por-el-mundo-londres.webp');
 }
 
 .Banners-testimonios {
