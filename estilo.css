@@ -1,0 +1,649 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+
+  --heading-2xl: 3.5rem;     /* 56px */
+  --heading-xl: 2.5rem;        /* 40px */
+  --heading-l: 2rem;         /* 32px */
+  --heading-m: 1.5rem;       /* 24px */
+  --heading-s: 1.25rem;      /* 20px */
+  --heading-xs: 1rem;        /* 16px */
+  --body-xl: 2rem;           /* 32px */
+  --body-l: 1.25rem;         /* 20px */
+  --body-m: 1.125rem;        /* 18px */
+  --body-s: 1rem;            /* 16px */
+  --button: 1rem;            /* 16px */
+  --second-button: 0.875rem; /* 14px */
+
+  --line-height-2xl:4rem;   /* 64px */
+  --line-height-xl: 3.5rem;      /* 56px */
+  --line-height-l: 2.5rem;       /* 40px */
+  --line-height-m: 2rem;    /* 32px */
+  --line-height-s: 1.75rem;   /* 28px */
+  --line-height-xs: 1.5rem;      /* 24px */
+
+  --line-height-body-l: 1.75rem;   /* 28px */
+  --line-height-body-m: 1.6rem;    /* 26px */
+  --line-height-body-s: 1.5rem;   /* 24px */
+  --line-height-button: 1.5rem;   /* 24px */
+  --line-height-second-button: 1.125rem; /* 18px */
+
+  --surface-page-primary: #22222E;
+  --text-color: #ffffff;
+  --accent-color: #facc15;
+  --placeholder-color:#b3b3b3;
+
+  --space-4: 0.25rem;  /* 4px */
+  --space-8: 0.5rem;   /* 8px */
+  --space-16: 1rem;    /* 16px */
+  --space-24: 1.5rem;  /* 24px */
+  --space-32: 2rem;    /* 32px */
+  --space-64: 4rem;    /* 64px */
+
+
+  --font-main: 'Inter', sans-serif;
+
+ .primary-button {
+    background-color: var(--accent-color);
+    color: var(--surface-page-primary);
+    padding: 0.75rem 1.5rem; /* 12px 24px */
+    border: none;
+    font-family: var(--font-main);
+    font-size: var(--body-s);
+    line-height: var(--line-height-xs);
+    text-decoration: none;
+}
+
+.primary-button:hover {
+   background-color: var(--surface-page-primary);
+  border: 1px solid var(--accent-color);
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+}
+
+/*scrollbar */
+/* Cambiar el ancho de la scrollbar */
+::-webkit-scrollbar {
+  width: 8px; /* ancho vertical */
+  height: 8px; /* alto horizontal */
+}
+
+/* Fondo de la barra */
+::-webkit-scrollbar-track {
+  background: var(--placeholder-color); /* color del track */
+}
+
+/* Color de la "thumb" (parte que se mueve) */
+::-webkit-scrollbar-thumb {
+  background:var(--accent-color); /* color de la barra */
+  border-radius: 5px; /* esquinas redondeadas */
+}
+
+/* Hover en la thumb */
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color);
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: var(--body-m);
+  line-height: var(--line-150);
+  color: var(--color-white);
+  background-color: var(--surface-page-primary);
+}
+
+h1 {
+  font-size: var(--heading-2xl);
+  line-height: var(--line-height-2xl);
+  text-shadow:2px 2px 6px rgba(0, 0, 0, 0.6);
+  color: var(--text-color);
+}
+
+h2 {
+  font-size: var(--heading-xl);
+  line-height: var(--line-48);
+  color: var(--text-color);
+  font-weight:700;
+  text-shadow:2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+h3 {
+  font-size: var(--heading-l);
+  line-height: var(--line-32);
+}
+
+h4 {
+  font-size: var(--heading-s);
+  line-height: var(--line-height-s);
+}
+
+p  {
+  font-size: var(--body-s);
+  line-height: var(--line-height-xs);
+  color: var(--text-color);
+}
+/* pendiente el resto si hacen falta */
+
+
+/*Footer */
+
+footer {
+  display: flex;                
+  justify-content: space-between;
+  align-items: flex-start; /* Alinea arriba (puede ser center también) */
+  padding: 40px 20px;            
+  max-width: 1200px;             
+  margin: 0 auto;                 
+}
+
+.logo-footer img {
+  max-width: 60%; 
+}
+
+.footer-links ul {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: var(--space-24); 
+}
+
+.footer-links a {
+  color: var(--placeholder-color);      
+  text-decoration: none;           
+  font-size: var(--body-s);      
+  transition: color 0.3s ease;   
+}
+
+.footer-links a:hover {
+  color: var(--text-color);     
+}
+
+footer h4 {
+  color: var(--accent-color);
+  padding-bottom: var(--space-32);
+}
+
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;  
+    align-items: center;      
+    text-align: center;     
+    gap: 1.5rem;
+  }
+
+  .footer-links {
+    margin-bottom: 1rem;
+  }
+
+  .footer-links h3 {
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-links ul {
+    padding: 0;
+    list-style: none;
+  }
+}
+
+
+
+.hero-section {
+ background-image: url('imagenes/tours-por-el-mundo-travel-world.webp');
+  background-size: cover;
+  background-position: center;
+  height: 80vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-32);
+  background-attachment: fixed;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.hero-content p {
+  font-size: var(--body-xl);
+  line-height: var(--line-height-body-l);
+}
+
+.heading-2xl{
+display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-32);
+}
+
+.destinos {
+  padding: var(--space-64);
+  text-align: center;
+  background-color: var(--surface-page-primary);
+}
+
+.destinos h2 {
+  font-size: var(--heading-xl);
+  color: var(--text-color);
+  margin-bottom: var(--space-32);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:var(--space-24);
+  margin-top: 2rem;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: brightness(0.7);
+  transition: filter 0.3s ease;
+}
+
+.card h3 {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  z-index: 2;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.card:hover img {
+  filter: brightness(0.5);
+}
+
+
+.about-us {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: var(--space-32); 
+  padding: var(--space-64);
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 600px;
+}
+
+.about-content {
+  flex: 1;
+  color: var(--text-color);
+  gap: var(--space-32);
+}
+
+.about-content h2 {
+  font-size: var(--heading-xl);
+  margin-bottom: var(--space-16);
+}
+
+.about-content p {
+  font-size: var(--body-s);
+  line-height: var(--line-height-body-s);
+  margin-bottom: var(--space-16);
+}
+
+.section-cifras {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: var(--space-64) auto;
+  padding: var(--space-32) var(--space-24);
+  flex-wrap: wrap;
+  text-align: center;
+  gap: var(--space-24);
+}
+
+.cifra {
+  flex: 1 1 200px;
+}
+
+.cifra-numero {
+  font-size:var(--heading-2xl);
+  line-height: var(--line-height-xl);
+  font-weight: bold;
+  color:var(--text-color);
+}
+
+.cifra-texto {
+  font-size: 16px;
+}
+
+.cards-3 {
+  display: flex;
+  align-items: center;
+  gap:var(--space-16);
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-bottom: var(--space-64);
+}
+
+.cards-3-section h2 {
+  text-align: center;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.card-ui {
+  background-color: var(--surface-page-primary);
+  border-radius: 16px;
+  box-shadow:0 4px 12px rgba(0, 0, 0, 0.1) ;
+  padding:var(--space-16);
+  max-width: 320px;
+  flex: 1 1 200px;
+  overflow:hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease; 
+}
+
+.content-card-ui {
+  color: var(--text-color);
+}
+
+.img-card-ui {
+  border-radius: 4px;
+  overflow: hidden;
+  padding-bottom: var(--space-24);
+  transition: transform 0.3s ease;
+  border-radius: var(--space-8);
+}
+
+.img-card-ui img:hover {
+  transform: scale(1.02);
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color:rgba(34, 34, 46, 0.8);
+  backdrop-filter: blur(10px); /* Efecto blur */
+  -webkit-backdrop-filter: blur(10px); /* Compatibilidad Safari */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+.logo img {
+  height: 50px;
+  width: auto;
+}
+
+.nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+.nav a.active {
+  color:var(--accent-color); 
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+/* Botón hamburguesa */
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Responsive para el header*/
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    color: var(--accent-color);
+  }
+
+  .nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background-color: var(--surface-page-primary);
+    width: 100%;
+    display: none;
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav.show {
+    display: block;
+  }
+}
+
+/*Testimonios*/
+
+.cards-testimonios {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center;
+  align-items: center;
+  padding: var(--space-32);
+  gap: var(--space-16);
+  max-width: 1200px;
+  margin: auto;
+  padding: var(--space-64);
+}
+
+.testimonio-content { 
+  flex: 1 1 calc(33.333% - var(--space-16));
+  min-width: 320px;                         
+  background-color: var(--surface-page-primary);
+  padding:var(--space-32);
+  box-shadow: 1.95px 1.95px 2.6px rgba(250, 204, 21, 0.15);
+}
+
+.testimonio-content h4 {
+color: var(--text-color);
+}
+
+
+
+/* Banners del sitio */
+.Banners {
+  display: flex;
+  flex-direction: column;
+  background-size: cover;
+  background-position:center;
+  height: 100vh; 
+  justify-content:center;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-32);
+  gap: var(--space-16);
+  background-attachment: fixed
+}
+
+.Banners-nosotros {
+  background-image: url('./imagenes/coliseo-romano.webp');
+}
+
+.Banners-destinos {
+  background-image: url('./imagenes/paisaje-amarillo.jpg');
+}
+
+.Banners-contacto {
+  background-image: url('./imagenes/viajes-por-el-mundo-londres.jpg');
+}
+
+.Banners-testimonios {
+  background-image: url('./imagenes/viajeros-felices.webp');
+}
+
+
+/* Formulario */
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: initial;
+  gap: var(--space-8);
+  padding: var(--space-32);
+  max-width: 800px;
+   margin: 0 auto;
+}
+
+.form input,
+.form button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+label {
+  color: var(--text-color);
+  font-size: var(--body-s);
+}
+
+::placeholder {
+  color: var(--placeholder-color);
+  font-size: var(--body-s);
+}
+
+
+/* Responsive para la section destinos*/
+@media (max-width: 900px) {
+  .grid-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grid-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Responsive para la section about us*/
+
+@media (max-width: 768px) {
+  .about-us {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--space-16);
+  }
+
+  .about-content {
+    max-width: 100%;
+  }
+}
+
+/* Responsive para la section cifras*/
+@media (max-width: 768px) {
+  .section-cifras {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Uso de Grid en Testimonios*/
+
+.titulo-galeria {
+  text-align: center;
+  font-size: var(--heading-xl);
+}
+
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-16);
+  max-width: 1400px;
+  margin: auto;
+  padding: var(--space-64);
+}
+
+.galeria-item {
+  overflow: hidden;
+  border-radius: var(--space-8);
+}
+
+.galeria-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: var(--space-4);
+  transition: transform 0.3s ease;
+}
+
+.galeria-item img:hover {
+  transform: scale(1.05);
+}
+
+/*Responsive galeria Grid testimonios */
+@media (max-width: 900px) {
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+}

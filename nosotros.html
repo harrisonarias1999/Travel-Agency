@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="keywords" content="viajes, turismo, guías" />
+    <meta name="robots" content="index,follow" />
+    <meta name="description"content="Explora el mundo con nuestros guías expertos."/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css" />
+    <link rel="icon" href="logo.ico" />
+  </head>
+  <body>
+ <header class="main-header">
+     <div class="logo">
+  <a href="index.html">
+    <img src="./imagenes/FAVICON-LOGOS/logo.png" alt="Logo ViajaConNosotros"/>
+  </a>
+</div>
+
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="destinos.html">Destinos</a></li>
+          <li><a href="nosotros.html" class="active">Sobre nosotros</a></li>
+          <li><a href="Testimonios.html">Testimonios</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+
+<main>
+<section class="Banners Banners-nosotros">
+  <h1>Sobre nosotros</h1>
+</section>
+ 
+<section class="about-us">
+  <div class="about-image">
+        <img src="./imagenes/maleta-de-viajero.png" alt="Guías alrededor del mundo"
+        />
+      </div>
+      <div class="about-content">
+        <h2>Descubre lo oculto en cada destino</h2>
+        <p>
+          Ellos te guiarán más allá de lo convencional, mostrándote los secretos mejor guardados, <strong> rincones mágicos y las maravillas locales que hacen único a cada destino</strong>.
+        </p>
+        <p>
+          Con su conocimiento, dedicación y pasión por los viajes, <strong>descubrirás historias que no aparecen en los libros</strong>, tradiciones vivas que aún laten en cada calle y la esencia verdadera de cada cultura.
+        </p>
+         <p>
+         No solo recorrerás lugares, sino que <strong>vivirás experiencias inolvidables</strong>: desde compartir con comunidades locales hasta contemplar paisajes que te dejarán sin aliento.
+        </p>
+        <p>
+         Prepárate para un viaje lleno de aventuras auténticas, momentos irrepetibles y recuerdos que atesorarás para siempre.
+        </p>
+      </div>
+</section>
+
+<section class="cards-3-section">
+  <h2>Nuestros guías</h2>
+
+  <div class="cards-3">
+    <div class="card-ui">
+      <div class="img-card-ui">
+        <img src="./imagenes/guia-3.webp" alt="mujer sonriendo" />
+      </div>
+      <div class="content-card-ui">
+        <h4>Laura Martínez</h4>
+        <p>Apasionada por la aventura, inspira confianza mientras transforma viajes en experiencias inolvidables.</p>
+      </div>
+    </div>
+
+    <div class="card-ui">
+      <div class="img-card-ui">
+        <img src="./imagenes/guia-1.webp" alt="mujer sonriendo" />
+      </div>
+      <div class="content-card-ui">
+        <h4>Camila Torres</h4>
+        <p>Sonriente y energética, conecta con todos creando recorridos únicos llenos de emoción.</p>
+      </div>
+    </div>
+
+    <div class="card-ui">
+      <div class="img-card-ui">
+        <img src="./imagenes/guia-2.webp" alt="hombre sonriendo" />
+      </div>
+      <div class="content-card-ui">
+        <h4>Javier Ramírez</h4>
+        <p>Explorador nato, transmite alegría y conocimiento en cada ruta que lidera por el mundo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+  <footer>
+  <div class="logo-footer">
+    <img src="./imagenes/logo-footer.svg" alt="logotipo">
+  </div>
+
+  <div class="footer-links">
+    <h4>Destinos</h4>
+    <ul>
+      <li><a href="#">Roma</a></li>
+      <li><a href="#">Venecia</a></li>
+      <li><a href="#">Ámsterdam</a></li>
+      <li><a href="#">París</a></li>
+      <li><a href="#">Egipto</a></li>
+      <li><a href="#">Río de Janeiro</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-links">
+    <h4>Enlaces</h4>
+    <ul>
+      <li><a href="nosotros.html">Sobre nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+       <li><a href="Testimonios.html">Testimonios</a></li>
+      <li><a href="politicas.html">Políticas de privacidad</a></li>
+    </ul>
+  </div>
+</footer>
+
+  <!-- GSAP + ScrollTrigger for .cards-3-section animation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      gsap.from(".about-us", {
+        scrollTrigger: {
+          trigger: ".about-us",
+          start: "top 80%",
+          toggleActions: "play none none none",
+        },
+        duration: 1,
+        opacity: 0,
+        y: 50,
+        ease: "power2.out",
+      });
+    </script>
+
+  <script>
+      const toggle = document.getElementById("menu-toggle");
+      const nav = document.getElementById("nav");
+
+      toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+      });
+    </script>
+
+</body>
+</html>
