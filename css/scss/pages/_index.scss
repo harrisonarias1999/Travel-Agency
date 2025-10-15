@@ -1,0 +1,45 @@
+// ===============================
+// 🏠 PÁGINA DE INICIO
+// ===============================
+
+.hero-section {
+  background-image: url('../imagenes/tours-por-el-mundo-travel-world.webp');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: $space-32;
+  background-attachment: fixed;
+
+  .hero-content {
+    max-width: 800px;
+
+    h1 {
+      font-size: $heading-2xl;
+      color: $text-color;
+    }
+
+    p {
+      font-size: $body-xl;
+      line-height: $line-height-body-l;
+      color: lighten($text-color, 10%);
+    }
+  }
+}
+
+.destinos {
+  padding: $space-64;
+  text-align: center;
+  background-color: $surface-page-primary;
+
+  h2 {
+    font-size: $heading-xl;
+    margin-bottom: $space-32;
+  }
+
+  .grid-cards {
+    display: grid;
+    grid-template-columns: repe

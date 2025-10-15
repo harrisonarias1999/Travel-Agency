@@ -1,0 +1,37 @@
+// ===============================
+// 🌍 PÁGINA DESTINOS
+// ===============================
+
+.cards-3-section {
+  text-align: center;
+  padding: $space-64 0;
+
+  h2 {
+    font-size: $heading-xl;
+    margin-bottom: $space-32;
+  }
+
+  .cards-3 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: $space-16;
+
+    .card-ui {
+      background: $surface-page-primary;
+      padding: $space-24;
+      border-radius: $space-8;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      max-width: 320px;
+      transition: transform 0.2s ease;
+
+      &:hover {
+        transform: translateY(-5px);
+      }
+
+      img {
+        border-radius: $space-8;
+      }
+    }
+  }
+}

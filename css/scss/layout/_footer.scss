@@ -1,0 +1,28 @@
+
+footer {
+  background-color: darken($surface-page-primary, 5%);
+  color: $text-color;
+  padding: $space-32;
+  text-align: center;
+  font-size: $body-s;
+
+  .footer-links {
+    @include flex-center(row, center, center);
+    gap: $space-24;
+    margin-bottom: $space-16;
+
+    a {
+      color: $text-color;
+      font-weight: 500;
+
+      &:hover {
+        color: $accent-color;
+      }
+    }
+  }
+
+  p {
+    color: lighten($text-color, 20%);
+    font-size: $body-s;
+  }
+}

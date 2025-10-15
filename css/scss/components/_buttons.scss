@@ -1,0 +1,32 @@
+
+.btn {
+  display: inline-block;
+  padding: $space-12 $space-24;
+  border-radius: 4px;
+  font-size: $body-s;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: $accent-color;
+  color: $surface-page-primary;
+
+  &:hover {
+    background-color: lighten($accent-color, 10%);
+    transform: scale(1.03);
+  }
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid $accent-color;
+  color: $accent-color;
+
+  &:hover {
+    background-color: $accent-color;
+    color: $surface-page-primary;
+  }
+}

@@ -1,0 +1,40 @@
+
+.hero {
+  @include flex-center(column, center, center);
+  text-align: center;
+  padding: $space-64 $space-16;
+  min-height: 80vh;
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.4),
+    rgba(0, 0, 0, 0.4)
+  ), url('../imagenes/hero.jpg') center/cover no-repeat;
+
+  h1 {
+    font-size: $heading-2xl;
+    line-height: $line-height-xl;
+    color: $accent-color;
+    margin-bottom: $space-24;
+  }
+
+  p {
+    font-size: $body-l;
+    color: $text-color;
+    max-width: 600px;
+  }
+
+  .hero-btn {
+    margin-top: $space-32;
+    padding: $space-16 $space-32;
+    background-color: $accent-color;
+    color: $surface-page-primary;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+      background-color: lighten($accent-color, 10%);
+      transform: scale(1.05);
+    }
+  }
+}

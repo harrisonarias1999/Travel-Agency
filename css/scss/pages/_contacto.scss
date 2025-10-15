@@ -1,0 +1,41 @@
+// ===============================
+// 📞 PÁGINA CONTACTO
+// ===============================
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $space-8;
+  padding: $space-32;
+  max-width: 800px;
+  margin: 0 auto;
+
+  label {
+    color: $text-color;
+    font-size: $body-s;
+  }
+
+  input,
+  button {
+    width: 100%;
+    padding: $space-8 $space-16;
+    font-size: $body-s;
+    border: none;
+    border-radius: 4px;
+  }
+
+  input::placeholder {
+    color: $placeholder-color;
+  }
+
+  button {
+    background-color: $accent-color;
+    color: $surface-page-primary;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: lighten($accent-color, 5%);
+    }
+  }
+}

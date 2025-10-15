@@ -1,0 +1,36 @@
+
+.card {
+  background-color: $surface-page-primary;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+  }
+
+  img {
+    width: 100%;
+    display: block;
+    border-bottom: 2px solid $accent-color;
+  }
+
+  .card-content {
+    padding: $space-24;
+    color: $text-color;
+
+    h3 {
+      font-size: $heading-s;
+      color: $accent-color;
+      margin-bottom: $space-8;
+    }
+
+    p {
+      font-size: $body-s;
+      line-height: $line-height-body-s;
+      color: lighten($text-color, 15%);
+    }
+  }
+}

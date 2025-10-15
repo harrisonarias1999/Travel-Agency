@@ -1,0 +1,53 @@
+
+header {
+  background-color: darken($surface-page-primary, 3%);
+  padding: $space-16 $space-32;
+
+  nav {
+    @include flex-center(row, space-between, center);
+    flex-wrap: wrap;
+
+    .logo {
+      font-size: $heading-l;
+      font-weight: 700;
+      color: $accent-color;
+    }
+
+    ul {
+      @include flex-center(row, flex-end, center);
+      gap: $space-24;
+
+      li a {
+        color: $text-color;
+        font-size: $body-s;
+        font-weight: 500;
+
+        &:hover {
+          color: $accent-color;
+        }
+      }
+    }
+  }
+
+  // Menú hamburguesa
+  .menu-toggle {
+    display: none;
+
+    @media (max-width: 768px) {
+      display: block;
+      cursor: pointer;
+    }
+  }
+
+  @media (max-width: 768px) {
+    nav ul {
+      display: none;
+
+      &.active {
+        display: flex;
+        flex-direction: column;
+        gap: $space-16;
+      }
+    }
+  }
+}

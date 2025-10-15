@@ -1,0 +1,38 @@
+// ===============================
+// 🧭 PÁGINA NOSOTROS
+// ===============================
+
+.about-us {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-32;
+  padding: $space-64;
+  max-width: 1400px;
+  margin: 0 auto;
+
+  .about-content {
+    flex: 1;
+    color: $text-color;
+
+    h2 {
+      font-size: $heading-xl;
+      margin-bottom: $space-16;
+    }
+
+    p {
+      font-size: $body-s;
+      line-height: $line-height-body-s;
+    }
+  }
+
+  .about-image img {
+    max-width: 600px;
+    border-radius: 1rem;
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
